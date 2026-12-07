@@ -54,10 +54,17 @@ Batch 3: 500/500 saved in 881.79 seconds; 63.85 MB reduced to 10.27 MB (83.91% s
 Batch 5 saved 1,498/1,500 images in about 37 minutes; 19.6 MB became 9.2 MB (about 53% smaller). Two source images returned not-found errors and retain their original-source fallback. No rate limiting was reported. Total protected images: 2,998.
 
 # Artwork Batch 6
-- [ ] Bake 1,500 images from priority offset 2,718 with six workers and a 0.5-second delay.
-- [ ] Verify source-host health, failures, size savings, resumability, and the resulting protected-image count, then stop for review.
+- [x] Bake 1,500 images from priority offset 2,718 with six workers and a 0.5-second delay.
+- [x] Verify source-host health, failures, size savings, resumability, and the resulting protected-image count, then stop for review.
 
-Batch 6 is running in the background with per-image manifest checkpoints. No recurring job or full-catalog crawl is scheduled.
+Batch 6 saved 1,499/1,500 images in about 33 minutes; 16.6 MB became 8.9 MB (about 46% smaller). One source image failed and retains its original-source fallback. The previously recorded local manifest contains 7,597 protected images.
+
+# Two queued 1,500-image artwork batches
+- [ ] Bake the next 1,500 unprotected images in priority order.
+- [ ] Automatically start the following fixed 1,500-image batch when the first ends.
+- [ ] Verify both reports, saved-image samples, fallback behavior, tests, and final protected-image count.
+
+Both exact URL lists are frozen before the first batch starts, exclude every already protected image, and contain no overlap. Each run uses six workers and a 0.5-second delay with per-image manifest checkpoints. No recurring full-catalog job is scheduled.
 
 # Sister-site artwork merge
 - [x] Merge saved covers from uga-tunes-school-beats (incl. uga-tune-trove links) into the cover list without re-baking.

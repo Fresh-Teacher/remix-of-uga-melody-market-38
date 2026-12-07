@@ -131,6 +131,7 @@ def bake(url, args):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--scope', choices=['pilot', 'mixed', 'priority', 'catalog'], default='pilot')
+    parser.add_argument('--url-file', type=Path, help='JSON array of exact URLs to bake; keeps queued batches deterministic')
     parser.add_argument('--limit', type=int, default=100)
     parser.add_argument('--offset', type=int, default=0)
     parser.add_argument('--workers', type=int, default=4)
@@ -145,6 +146,12 @@ def main():
     args.cache.mkdir(parents=True, exist_ok=True)
     ASSETS.mkdir(parents=True, exist_ok=True)
     urls = select_urls(args.scope)
+    if args.url_file:
+        urls = json.loads(args.url_file.read_text())
+        if not isinstance(urls, list) or not all(isinstance(url, str) and url.startswith(('https://', 'http://')) for url in urls):
+            parser.error('--url-file must contain a JSON array of HTTP(S) URLs')
+        if len(urls) != len(set(urls)):
+            parser.error('--url-file contains duplicate URLs')
     selected = urls[args.offset:args.offset + args.limit]
     manifest = json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {}
     results = []
@@ -158,7 +165,7 @@ def main():
                 manifest[row['url']] = row['pointer']
                 write_json(MANIFEST, manifest)  # checkpoint every completed image
             print(f"{len(results)}/{len(selected)} {row['status']} {urlparse(row['url']).hostname}", flush=True)
-    report = {'scope': args.scope, 'eligibleUniqueUrls': len(urls), 'selected': len(selected), 'offset': args.offset, 'limit': args.limit, 'workers': args.workers, 'maxDimension': args.size, 'quality': args.quality, 'seconds': round(time.monotonic() - started, 2), 'statuses': dict(Counter(r['status'] for r in results)), 'sourceHosts': dict(Counter(urlparse(u).hostname for u in selected)), 'originalBytes': sum(r.get('originalBytes', 0) for r in results), 'bakedBytes': sum(r.get('bakedBytes', 0) for r in results), 'results': sorted(results, key=lambda r: r['url'])}
+    report = {'scope': args.scope, 'urlFile': str(args.url_file) if args.url_file else None, 'eligibleUniqueUrls': len(urls), 'selected': len(selected), 'offset': args.offset, 'limit': args.limit, 'workers': args.workers, 'maxDimension': args.size, 'quality': args.quality, 'seconds': round(time.monotonic() - started, 2), 'statuses': dict(Counter(r['status'] for r in results)), 'sourceHosts': dict(Counter(urlparse(u).hostname for u in selected)), 'originalBytes': sum(r.get('originalBytes', 0) for r in results), 'bakedBytes': sum(r.get('bakedBytes', 0) for r in results), 'results': sorted(results, key=lambda r: r['url'])}
     write_json(args.report, report)
     print(json.dumps({k: v for k, v in report.items() if k != 'results'}, indent=2))
     return 1 if any(r['status'] == 'failed' for r in results) else 0
