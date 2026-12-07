@@ -37,3 +37,4 @@ use the editor.
 - Fresh Teacher audio streams from raw.githubusercontent.com rather than CDN copies, keeping ~2 GB of mixes out of the repo.
 - Bake artwork offline in bounded batches into immutable Lovable asset pointers, resolving original URLs through a separate manifest; this protects images without changing catalog IDs, audio, or inflating git with binaries.
 - Keep mixed-provider trial selection deterministic and independent of the live manifest so interrupted runs retry the same URLs rather than silently selecting new images.
+- baked-artwork.json values may be absolute https URLs to sister Lovable sites' assets; resolveArtwork returns them as-is, avoiding re-baking already-hosted covers.

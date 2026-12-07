@@ -7,6 +7,7 @@ const entries: Record<string, string> = manifest;
 /** Prefer our immutable copy; untouched URLs continue to work during partial baking. */
 export function resolveArtwork(source: string): string {
   const pointer = entries[source];
+  if (pointer?.startsWith('https://')) return pointer;
   return pointer ? pointers[`../../assets/music-artwork/${pointer}`]?.url ?? source : source;
 }
 

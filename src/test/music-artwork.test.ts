@@ -9,9 +9,15 @@ describe('Baked artwork resolution', () => {
     expect(resolveArtwork(radio)).toMatch(/^\/__l5e\/assets-v1\//);
     expect(resolveArtwork(radio)).not.toBe(radio);
   });
-  it('resolves all 32 pilot and 250 Batch 2 images to immutable assets', () => {
-    expect(Object.keys(manifest)).toHaveLength(282);
-    for (const source of Object.keys(manifest)) expect(resolveArtwork(source)).toMatch(/^\/__l5e\/assets-v1\//);
+  it('resolves all 13,934 saved images to local or sister-site immutable assets', () => {
+    expect(Object.keys(manifest)).toHaveLength(13934);
+    for (const source of Object.keys(manifest)) expect(resolveArtwork(source)).toMatch(/^(https:\/\/[a-z0-9-]+\.lovable\.app)?\/__l5e\/assets-v1\//);
+  });
+  it('uses sister-site copies directly and falls back to the original host', () => {
+    const src = 'https://cdn.howwe.ug/_arts_/_180_/howwe_1626989678.webp';
+    const saved = resolveArtwork(src);
+    expect(saved).toMatch(/^https:\/\/uga-tune-trove\.lovable\.app\/__l5e\//);
+    expect(artworkFallback(src, saved)).toBe(src);
   });
   it('protects all 250 Batch 2 images including 125 from each provider', () => {
     expect(batch2.results).toHaveLength(250);

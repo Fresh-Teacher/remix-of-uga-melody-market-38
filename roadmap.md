@@ -58,3 +58,8 @@ Batch 5 saved 1,498/1,500 images in about 37 minutes; 19.6 MB became 9.2 MB (abo
 - [ ] Verify source-host health, failures, size savings, resumability, and the resulting protected-image count, then stop for review.
 
 Batch 6 is running in the background with per-image manifest checkpoints. No recurring job or full-catalog crawl is scheduled.
+
+# Sister-site artwork merge
+- [x] Merge saved covers from uga-tunes-school-beats (incl. uga-tune-trove links) into the cover list without re-baking.
+
+Recorded (2026-12-07): 7,597 local + 6,337 sister-site entries = 13,934 protected covers (46.1% of 30,198). 16,264 remain unbaked. Fallback to the original host is unchanged.
