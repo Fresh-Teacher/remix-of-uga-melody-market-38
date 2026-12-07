@@ -1,0 +1,4272 @@
+{
+  "bakedBytes": 1636236,
+  "eligibleUniqueUrls": 250,
+  "limit": 250,
+  "maxDimension": 512,
+  "offset": 0,
+  "originalBytes": 5821633,
+  "quality": 80,
+  "results": [
+    {
+      "attempts": 1,
+      "bakedBytes": 8798,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 8932,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "1e6063c6bc9575da82d73833.webp.asset.json",
+      "seconds": 2.33,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a-forest-music_1727209289.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6240,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 6492,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "9eae244469268b3db590c03e.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a-jay_1698174331.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3634,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 3818,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "657c7aed37c1682ded553d02.webp.asset.json",
+      "seconds": 1.84,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a-jockey_1733866371.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4126,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4214,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "42d635ee53dc3c0007fd9951.webp.asset.json",
+      "seconds": 1.82,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a-king-drip_1745958365.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4622,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4760,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "1418fa0c90a764cc7017afd7.webp.asset.json",
+      "seconds": 1.67,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a-king_1677107287.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3192,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 3386,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "e0a4b10d57cbe0e130e5cd9c.webp.asset.json",
+      "seconds": 1.64,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a-lemon-j-ug-256_1747610082.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5100,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 5284,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "6de8452f709b174c75ae846e.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a-lucky-luka_1679442549.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6774,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 6972,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "b901718b5b40937b4cb6eca2.webp.asset.json",
+      "seconds": 1.55,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a-mos-music_1750924653.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4326,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 7984,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "0cfd5c7bc00bbaeddefc54ee.webp.asset.json",
+      "seconds": 1.48,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a-squared_1765132637.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7298,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 7588,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "fe8ea7498835d1edd4bf05c6.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a-tuff-sim_1664834167.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2688,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 2788,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "7c84a6a7db0745e0c848ba42.webp.asset.json",
+      "seconds": 1.64,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a128-lugaboy_1655676871.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4674,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 7596,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "c9d41c6743f60c7122148b5d.webp.asset.json",
+      "seconds": 1.58,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a1king_1773013550.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6232,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 6372,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "1181e7d130053db8142cd1cd.webp.asset.json",
+      "seconds": 1.44,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/a1thy-dinz_1729713202.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2516,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 2632,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "153318b62d3d5ef2235b72d9.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/aarashvybz_1730757067.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2890,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 2990,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "262283b26c5f2383a5738102.webp.asset.json",
+      "seconds": 1.64,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/aaron-bamu_1732656999.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2022,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 2084,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "6f9cf02746e9cdfa4970a029.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/aaron-josiah_1716841384.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4250,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4404,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "5003372ec557c41c95925ff5.webp.asset.json",
+      "seconds": 1.49,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/aaron-k-4letters_1708629512.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4824,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 5018,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "cf3157901f4d5d96d824af22.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/aaron-piriton-piritex_1706395071.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7174,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 7394,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "205e68de7774d2e76d1a0e94.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/aaron-professional_1705949285.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2856,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 3098,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "d17a4eed2db7882d989b0171.webp.asset.json",
+      "seconds": 1.5,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/aaronic-boom_1682882818.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2348,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 2508,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "60e0fa9ac931614d2904af00.webp.asset.json",
+      "seconds": 1.55,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/aaronite-king_1709062868.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4418,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4500,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "5e61eccdfaeed47bb394d0b3.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/ab-boyz-uganda_1678387733.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6584,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 10544,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "7114e9a410ff521110072964.webp.asset.json",
+      "seconds": 1.42,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alex-kado_1778628261.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5314,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 5552,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "d474c0c22294ceb74df8c6bd.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alex-musiq-ug_1699472408.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2430,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 2592,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "408aef0c67f7221d1eb55ed0.webp.asset.json",
+      "seconds": 1.66,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alex-phronesis_1677104982.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3750,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 3926,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "c9097f9198dffafee37b171b.webp.asset.json",
+      "seconds": 1.48,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alex-prosper-wizboy-widrie_1718140870.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2970,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 3080,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "b86b46622db4d73ba544b58e.webp.asset.json",
+      "seconds": 1.37,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alex-wamala_1673295711.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4616,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4722,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "285b714561a02dd685d01bb2.webp.asset.json",
+      "seconds": 1.55,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alex-winter_1652855581.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8110,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 8410,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "5fc016d54bad246cbcd7733c.webp.asset.json",
+      "seconds": 1.68,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alexizo_1696466014.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3496,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 6090,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "5a2c58d4c6963956c71988e3.webp.asset.json",
+      "seconds": 1.5,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alfan-k_1769999132.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5898,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 6038,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "e40a92d99fa6a96ad7144eed.webp.asset.json",
+      "seconds": 1.63,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alfresh-kaiswoo_1706735539.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4106,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4204,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "6446b66bf960272a7b3ca4fc.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alfrixz-official_1668462488.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5948,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 6228,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "cafd9c1e31035783c47d2b75.webp.asset.json",
+      "seconds": 1.64,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/ali-king_1693936400.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3644,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 3862,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "dc1bfd888a627c9ec2f9c21d.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/ali-mugi_1731281044.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4048,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4206,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "50af8f9c968c15645072d867.webp.asset.json",
+      "seconds": 2.2,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/ali-viral_1712780249.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5458,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 5558,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "90038e148b10976f6709a07d.webp.asset.json",
+      "seconds": 2.24,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/ali-zziwa_1739405101.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8688,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 8906,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "8881e344777a6993b31779b2.webp.asset.json",
+      "seconds": 1.67,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alian-pound_1750410118.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4774,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 5048,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "90c2bc524379f3a5b8403d29.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alicia-bag_1741213791.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6558,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 6756,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "b1056de6d52cfcdaebc43981.webp.asset.json",
+      "seconds": 1.4,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alicia-eva_1663221819.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4886,
+      "bakedDimensions": [
+        180,
+        190
+      ],
+      "originalBytes": 5020,
+      "originalDimensions": [
+        180,
+        190
+      ],
+      "pointer": "5d81d937b4a34fe98472f9dc.webp.asset.json",
+      "seconds": 1.47,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alien-k-wine_1655247376.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2728,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 2854,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "c1f3c07bc30a5e41a49309f0.webp.asset.json",
+      "seconds": 1.48,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alijjo-lecturer_1696284007.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5298,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 5530,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "4948f21d95929412af072629.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alikayz_1738123229.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4610,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4734,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "59acdb2cedf91410cc90ee32.webp.asset.json",
+      "seconds": 1.5,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alimo-simo_1673378636.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3488,
+      "bakedDimensions": [
+        180,
+        184
+      ],
+      "originalBytes": 3626,
+      "originalDimensions": [
+        180,
+        184
+      ],
+      "pointer": "8e521cc5fa274928060b10ad.webp.asset.json",
+      "seconds": 1.38,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alimpa-ronald_1650296821.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2938,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 3066,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "231a0c81d6cc2e98e622e54b.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alina-kay_1683062036.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6828,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 7026,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "4b8ec8f4304612b4b9b8ac98.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alinah-legas_1661111732.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4286,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4468,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "ac7c67a4df589719f7d7aabf.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alion_1679608269.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5720,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 5834,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "571c407d38c08e4f54426931.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alison-k_1656879528.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4902,
+      "bakedDimensions": [
+        180,
+        222
+      ],
+      "originalBytes": 5018,
+      "originalDimensions": [
+        180,
+        222
+      ],
+      "pointer": "81b5ca65ffbb25bb666b8226.webp.asset.json",
+      "seconds": 1.34,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/aliyah-shaky_1738300069.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3668,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 3762,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "c299e5f71b8242127c0b446e.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alka-palz_1728330504.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5620,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 5776,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "a56b253d5ebab84d863f1c38.webp.asset.json",
+      "seconds": 1.48,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/alkha-khalil_1676233036.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2808,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4720,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "d62e3272813a8e332c2977be.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/allan-bb_1765242507.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4228,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4462,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "34cd5b011e04e9d19af0ad66.webp.asset.json",
+      "seconds": 1.63,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/allan-cokey_1730050812.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4178,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4270,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "1212c5d5b568e2a966a2fff9.webp.asset.json",
+      "seconds": 1.49,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/allan-flash_1649928746.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7836,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 8050,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "a2c3609f6f187e9e80159981.webp.asset.json",
+      "seconds": 1.62,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/allan-gram_1704179041.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7320,
+      "bakedDimensions": [
+        180,
+        225
+      ],
+      "originalBytes": 7588,
+      "originalDimensions": [
+        180,
+        225
+      ],
+      "pointer": "9fe353bdf56474fd0b095448.webp.asset.json",
+      "seconds": 1.67,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/allan-hendrik-paper-daddy_1656652779.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4580,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 4786,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "1ecabb268f2ae982af5bf1da.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/ap.-aaron-benon-mutungha_1651012072.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4230,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 28389,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "3e66fbfb35b7d4831ddf7b0c.webp.asset.json",
+      "seconds": 1.35,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_0a4ee14d51a8fc08f59b5814ee1735d8_1550643262.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8110,
+      "bakedDimensions": [
+        200,
+        208
+      ],
+      "originalBytes": 7226,
+      "originalDimensions": [
+        200,
+        208
+      ],
+      "pointer": "2c846f2d5a018ad69710814a.webp.asset.json",
+      "seconds": 1.41,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1588282973.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10988,
+      "bakedDimensions": [
+        200,
+        300
+      ],
+      "originalBytes": 9412,
+      "originalDimensions": [
+        200,
+        300
+      ],
+      "pointer": "25885b74a9cdffd1baa21632.webp.asset.json",
+      "seconds": 1.59,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1588541951.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3502,
+      "bakedDimensions": [
+        200,
+        133
+      ],
+      "originalBytes": 3712,
+      "originalDimensions": [
+        200,
+        133
+      ],
+      "pointer": "14acc9c13f25014a3b781448.webp.asset.json",
+      "seconds": 1.5,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1590446794.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10728,
+      "bakedDimensions": [
+        190,
+        300
+      ],
+      "originalBytes": 9272,
+      "originalDimensions": [
+        190,
+        300
+      ],
+      "pointer": "e418688610c42ed84fb2a955.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1591566627.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9678,
+      "bakedDimensions": [
+        198,
+        300
+      ],
+      "originalBytes": 8743,
+      "originalDimensions": [
+        198,
+        300
+      ],
+      "pointer": "082e18097524079e750d0300.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1593375882.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8196,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 7009,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "9e8b85ef6300b1f4df05d3f6.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1593764757.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 14392,
+      "bakedDimensions": [
+        200,
+        250
+      ],
+      "originalBytes": 11348,
+      "originalDimensions": [
+        200,
+        250
+      ],
+      "pointer": "9badb8894f4b6ed2041a6119.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1597005437.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4000,
+      "bakedDimensions": [
+        200,
+        160
+      ],
+      "originalBytes": 4048,
+      "originalDimensions": [
+        200,
+        160
+      ],
+      "pointer": "8acb5ce08349d0f3f30f3c6e.webp.asset.json",
+      "seconds": 1.46,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1598502163.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4666,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 5021,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "98a792cf2243cc8f994fd74f.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1599688128.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2260,
+      "bakedDimensions": [
+        200,
+        185
+      ],
+      "originalBytes": 3265,
+      "originalDimensions": [
+        200,
+        185
+      ],
+      "pointer": "dccbad85fbd10a384b4a9a21.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1600822357.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4656,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 4813,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "e7077561b01aa30c540e709c.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1602026001.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3906,
+      "bakedDimensions": [
+        200,
+        266
+      ],
+      "originalBytes": 4723,
+      "originalDimensions": [
+        200,
+        266
+      ],
+      "pointer": "6f15567b1046415e4dc6f85d.webp.asset.json",
+      "seconds": 1.66,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1602537382.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4120,
+      "bakedDimensions": [
+        200,
+        205
+      ],
+      "originalBytes": 4501,
+      "originalDimensions": [
+        200,
+        205
+      ],
+      "pointer": "04ff0c5cc10147cfe63a9978.webp.asset.json",
+      "seconds": 1.93,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1602623205.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7806,
+      "bakedDimensions": [
+        200,
+        300
+      ],
+      "originalBytes": 7672,
+      "originalDimensions": [
+        200,
+        300
+      ],
+      "pointer": "efdb61daeeefe596309e95c3.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1603333730.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 11618,
+      "bakedDimensions": [
+        200,
+        298
+      ],
+      "originalBytes": 9765,
+      "originalDimensions": [
+        200,
+        298
+      ],
+      "pointer": "1a0a615c28ef0e048f4b5b6d.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1604277933.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5884,
+      "bakedDimensions": [
+        200,
+        300
+      ],
+      "originalBytes": 5844,
+      "originalDimensions": [
+        200,
+        300
+      ],
+      "pointer": "e70f9242dd1a3e37c6b3f159.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1604947541.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6700,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 6063,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "7a5be8172580ba890dc9cd5e.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1607266480.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8254,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 7068,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "fa107f7e7ee907509ac39d18.webp.asset.json",
+      "seconds": 1.55,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1608440233.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 11122,
+      "bakedDimensions": [
+        187,
+        300
+      ],
+      "originalBytes": 9440,
+      "originalDimensions": [
+        187,
+        300
+      ],
+      "pointer": "f04ec1c4ce8412fb84e272e4.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1608681074.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2856,
+      "bakedDimensions": [
+        193,
+        300
+      ],
+      "originalBytes": 3800,
+      "originalDimensions": [
+        193,
+        300
+      ],
+      "pointer": "778219ce6e1bb40259776b01.webp.asset.json",
+      "seconds": 1.6,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1609725853.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6606,
+      "bakedDimensions": [
+        200,
+        300
+      ],
+      "originalBytes": 6709,
+      "originalDimensions": [
+        200,
+        300
+      ],
+      "pointer": "9e0167fd651a558d1b0ca081.webp.asset.json",
+      "seconds": 1.82,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1611823055.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9510,
+      "bakedDimensions": [
+        200,
+        266
+      ],
+      "originalBytes": 8681,
+      "originalDimensions": [
+        200,
+        266
+      ],
+      "pointer": "e42364a7674419ece4ad2bf5.webp.asset.json",
+      "seconds": 2.07,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1613518525.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6690,
+      "bakedDimensions": [
+        200,
+        207
+      ],
+      "originalBytes": 6267,
+      "originalDimensions": [
+        200,
+        207
+      ],
+      "pointer": "2d38dc2c8e6ac85815488a78.webp.asset.json",
+      "seconds": 1.33,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1613904985.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4244,
+      "bakedDimensions": [
+        200,
+        214
+      ],
+      "originalBytes": 5134,
+      "originalDimensions": [
+        200,
+        214
+      ],
+      "pointer": "1316427f1f7804235c8a8bd3.webp.asset.json",
+      "seconds": 1.58,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1614292453.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7232,
+      "bakedDimensions": [
+        200,
+        181
+      ],
+      "originalBytes": 6600,
+      "originalDimensions": [
+        200,
+        181
+      ],
+      "pointer": "3f2760d2754448f95e5aced1.webp.asset.json",
+      "seconds": 1.58,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1621896307.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8908,
+      "bakedDimensions": [
+        200,
+        300
+      ],
+      "originalBytes": 8725,
+      "originalDimensions": [
+        200,
+        300
+      ],
+      "pointer": "265737a434f24875fbe32335.webp.asset.json",
+      "seconds": 1.4,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1622413727.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9964,
+      "bakedDimensions": [
+        150,
+        300
+      ],
+      "originalBytes": 8436,
+      "originalDimensions": [
+        150,
+        300
+      ],
+      "pointer": "3409a7afea0263bcec9384bd.webp.asset.json",
+      "seconds": 1.49,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1623106204.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3332,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 3908,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "afdd7d9aaf9859f418d8a221.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1623598282.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4190,
+      "bakedDimensions": [
+        200,
+        229
+      ],
+      "originalBytes": 4879,
+      "originalDimensions": [
+        200,
+        229
+      ],
+      "pointer": "791d39c75650a9cc813c5783.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1623707812.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9646,
+      "bakedDimensions": [
+        200,
+        273
+      ],
+      "originalBytes": 8308,
+      "originalDimensions": [
+        200,
+        273
+      ],
+      "pointer": "ee7e58a2d4b294ab695ca3b4.webp.asset.json",
+      "seconds": 1.9,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1626821653.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5234,
+      "bakedDimensions": [
+        200,
+        300
+      ],
+      "originalBytes": 5799,
+      "originalDimensions": [
+        200,
+        300
+      ],
+      "pointer": "a6b04dbebc31dce87e56c2aa.webp.asset.json",
+      "seconds": 1.49,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1631655073.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5848,
+      "bakedDimensions": [
+        199,
+        300
+      ],
+      "originalBytes": 6022,
+      "originalDimensions": [
+        199,
+        300
+      ],
+      "pointer": "60fedf8e0d3ca2664aa54c2f.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1632953355.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6214,
+      "bakedDimensions": [
+        200,
+        195
+      ],
+      "originalBytes": 5955,
+      "originalDimensions": [
+        200,
+        195
+      ],
+      "pointer": "91e779da3e411204bbc5984a.webp.asset.json",
+      "seconds": 1.36,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1633989145.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7016,
+      "bakedDimensions": [
+        200,
+        150
+      ],
+      "originalBytes": 6159,
+      "originalDimensions": [
+        200,
+        150
+      ],
+      "pointer": "54d28357b128e7e3ddf5be47.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1640752756.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4144,
+      "bakedDimensions": [
+        200,
+        216
+      ],
+      "originalBytes": 4694,
+      "originalDimensions": [
+        200,
+        216
+      ],
+      "pointer": "5c78dd1a4d864d010d92a97e.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1641150283.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5246,
+      "bakedDimensions": [
+        200,
+        121
+      ],
+      "originalBytes": 4957,
+      "originalDimensions": [
+        200,
+        121
+      ],
+      "pointer": "4ba221b3806bc173c3531699.webp.asset.json",
+      "seconds": 2.16,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1641329437.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8650,
+      "bakedDimensions": [
+        200,
+        197
+      ],
+      "originalBytes": 7468,
+      "originalDimensions": [
+        200,
+        197
+      ],
+      "pointer": "652761b02c7d55e1151bccf8.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1642118243.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10904,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 8999,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "8bbf621311f8619842a61d40.webp.asset.json",
+      "seconds": 2.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1643565972.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8154,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 7335,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "c63c710470a6f8555ad0b65b.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1645051762.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6748,
+      "bakedDimensions": [
+        199,
+        300
+      ],
+      "originalBytes": 40335,
+      "originalDimensions": [
+        199,
+        300
+      ],
+      "pointer": "abad125224d2f0d115a614fe.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_1aab30db29d1759b79b542e8f74a6ce5_1469008089.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 13210,
+      "bakedDimensions": [
+        199,
+        300
+      ],
+      "originalBytes": 57877,
+      "originalDimensions": [
+        199,
+        300
+      ],
+      "pointer": "2c19c0fd873779c0c391425d.webp.asset.json",
+      "seconds": 1.65,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_2d255f00b9cc461e701716706f98019b_1456226899.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2620,
+      "bakedDimensions": [
+        200,
+        133
+      ],
+      "originalBytes": 16821,
+      "originalDimensions": [
+        200,
+        133
+      ],
+      "pointer": "570b89c8bbd8c7d69d183285.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_41698a2807acdf2de52363c9a9210886_1515136154.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6532,
+      "bakedDimensions": [
+        200,
+        266
+      ],
+      "originalBytes": 10386,
+      "originalDimensions": [
+        200,
+        266
+      ],
+      "pointer": "7e67e1ccc2a8cbf00ac7024a.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_4530a5411dd716ca1d4c7c5a8e953d12_1439805961.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8110,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 40177,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "7c8bfc8a9412d68c6fd0c620.webp.asset.json",
+      "seconds": 1.6,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_607daa67734d1e86baf8fd50e6bb7911_1505725304.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5026,
+      "bakedDimensions": [
+        200,
+        133
+      ],
+      "originalBytes": 25861,
+      "originalDimensions": [
+        200,
+        133
+      ],
+      "pointer": "ea47119e6cf1c3c3cfde3bf7.webp.asset.json",
+      "seconds": 1.38,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_610efd38604356f3596619f535bdc6a5_1482232592.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4192,
+      "bakedDimensions": [
+        200,
+        300
+      ],
+      "originalBytes": 34011,
+      "originalDimensions": [
+        200,
+        300
+      ],
+      "pointer": "bb31805196ae0c63b6d087c6.webp.asset.json",
+      "seconds": 1.73,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_68637032a485debc5214a02147aa268c_1545035157.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9848,
+      "bakedDimensions": [
+        200,
+        266
+      ],
+      "originalBytes": 51204,
+      "originalDimensions": [
+        200,
+        266
+      ],
+      "pointer": "d0830a727e214bf9d1c80163.webp.asset.json",
+      "seconds": 1.64,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_71525d4da520cc6367ed4c9abd106925_1487749723.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2130,
+      "bakedDimensions": [
+        200,
+        133
+      ],
+      "originalBytes": 13063,
+      "originalDimensions": [
+        200,
+        133
+      ],
+      "pointer": "6a57d5296c234d228c7589d0.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_74d93f9d36a9f6094d9e7fb8e316c2e7_1543305116.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10030,
+      "bakedDimensions": [
+        200,
+        201
+      ],
+      "originalBytes": 12980,
+      "originalDimensions": [
+        200,
+        201
+      ],
+      "pointer": "e6c759f7a0990b535ada80f8.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_7c71cacad4cb7c05f7756f8b5bb999c9_1387791839.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7600,
+      "bakedDimensions": [
+        200,
+        266
+      ],
+      "originalBytes": 50703,
+      "originalDimensions": [
+        200,
+        266
+      ],
+      "pointer": "1d6d3df237d38e323f074894.webp.asset.json",
+      "seconds": 1.65,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_8161dab6f2af5b4efb99deabac49b65a_1542272147.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3212,
+      "bakedDimensions": [
+        200,
+        154
+      ],
+      "originalBytes": 23093,
+      "originalDimensions": [
+        200,
+        154
+      ],
+      "pointer": "a57a9fa5c0d58a2a61820b57.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_8a75b11710f1ad50ad82058893f6af25_1529911995.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2686,
+      "bakedDimensions": [
+        200,
+        206
+      ],
+      "originalBytes": 3734,
+      "originalDimensions": [
+        200,
+        206
+      ],
+      "pointer": "b63470431e1fcbbbbec412c8.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_a-hundred_1556525887.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2900,
+      "bakedDimensions": [
+        200,
+        187
+      ],
+      "originalBytes": 3980,
+      "originalDimensions": [
+        200,
+        187
+      ],
+      "pointer": "63fb481a10fdafdb61cac5ed.webp.asset.json",
+      "seconds": 1.81,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_a.x.i.z_1569449865.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4126,
+      "bakedDimensions": [
+        200,
+        266
+      ],
+      "originalBytes": 5358,
+      "originalDimensions": [
+        200,
+        266
+      ],
+      "pointer": "68b790f0531ae7269dddd48e.webp.asset.json",
+      "seconds": 1.5,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_alex-magala_1563265305.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7600,
+      "bakedDimensions": [
+        200,
+        240
+      ],
+      "originalBytes": 7043,
+      "originalDimensions": [
+        200,
+        240
+      ],
+      "pointer": "bf843b66de84440cc8935688.webp.asset.json",
+      "seconds": 1.5,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_alex-ug_1583735971.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2730,
+      "bakedDimensions": [
+        200,
+        266
+      ],
+      "originalBytes": 3584,
+      "originalDimensions": [
+        200,
+        266
+      ],
+      "pointer": "60309ff4b689e650b294a4a9.webp.asset.json",
+      "seconds": 1.6,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_alexander-k-divine_1583912397.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6866,
+      "bakedDimensions": [
+        200,
+        266
+      ],
+      "originalBytes": 6779,
+      "originalDimensions": [
+        200,
+        266
+      ],
+      "pointer": "54b18c39293575581a0292bc.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_algee-ooto_1583999370.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4492,
+      "bakedDimensions": [
+        200,
+        300
+      ],
+      "originalBytes": 5876,
+      "originalDimensions": [
+        200,
+        300
+      ],
+      "pointer": "df841ad9ca8b737c24d46a4b.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_ali-mj_1566545009.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2266,
+      "bakedDimensions": [
+        200,
+        191
+      ],
+      "originalBytes": 3110,
+      "originalDimensions": [
+        200,
+        191
+      ],
+      "pointer": "9dcfdfa954e7958de1cf2b86.webp.asset.json",
+      "seconds": 1.7,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_alicia-baby_1581454452.png"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 11478,
+      "bakedDimensions": [
+        200,
+        266
+      ],
+      "originalBytes": 9661,
+      "originalDimensions": [
+        200,
+        266
+      ],
+      "pointer": "1571824f4eacdfe1587846dc.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_alkee_1577657731.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5572,
+      "bakedDimensions": [
+        200,
+        299
+      ],
+      "originalBytes": 6571,
+      "originalDimensions": [
+        200,
+        299
+      ],
+      "pointer": "c8104cff9fd150f2433e00a0.webp.asset.json",
+      "seconds": 1.58,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_allan-destiny_1554801782.jpeg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9032,
+      "bakedDimensions": [
+        200,
+        211
+      ],
+      "originalBytes": 7842,
+      "originalDimensions": [
+        200,
+        211
+      ],
+      "pointer": "28f05cbaad01464d55053807.webp.asset.json",
+      "seconds": 2.41,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_am_1585121800.png"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2052,
+      "bakedDimensions": [
+        200,
+        158
+      ],
+      "originalBytes": 15158,
+      "originalDimensions": [
+        200,
+        158
+      ],
+      "pointer": "cb954f96943025ab91bb0505.webp.asset.json",
+      "seconds": 1.5,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_cc4ef3d454b15c09bfb1522fbd66eb22_1551427188.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 2988,
+      "bakedDimensions": [
+        200,
+        300
+      ],
+      "originalBytes": 28985,
+      "originalDimensions": [
+        200,
+        300
+      ],
+      "pointer": "5b42cefc7744f782c485a24a.webp.asset.json",
+      "seconds": 1.55,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_d2bb3167fe93d8fbc8e3e0c68ef758e4_1529748457.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3254,
+      "bakedDimensions": [
+        200,
+        209
+      ],
+      "originalBytes": 4798,
+      "originalDimensions": [
+        200,
+        209
+      ],
+      "pointer": "855efda5162eb6a7078220c6.webp.asset.json",
+      "seconds": 1.49,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_d379e77aeb670eb1d5f63a7adb4138af_1414306835.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5214,
+      "bakedDimensions": [
+        200,
+        179
+      ],
+      "originalBytes": 15690,
+      "originalDimensions": [
+        200,
+        179
+      ],
+      "pointer": "78dda6a14ba00c659caa4577.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_e58a7cfaa37ddef5a6bc0dcef486606c_1424240297.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8984,
+      "bakedDimensions": [
+        200,
+        202
+      ],
+      "originalBytes": 43941,
+      "originalDimensions": [
+        200,
+        202
+      ],
+      "pointer": "665d8db99611bd621a15a0d8.webp.asset.json",
+      "seconds": 1.61,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_e6cbd4c35b8e75603d2fbcae9b220979_1522746735.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6158,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 34206,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "55ac450311c9b865a976ef18.webp.asset.json",
+      "seconds": 1.63,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_59a6eeaaa093cb46afa3fb034d5f228d_1657366018.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5794,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 32656,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "acae025154406bd010ace4e5.webp.asset.json",
+      "seconds": 1.35,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_6bd8407bf6d5ceee8602e3fad4c3511f_1596733669.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9516,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 45627,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "5bb183fa8bc58cec2f453594.webp.asset.json",
+      "seconds": 1.45,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_76a8c0154aa537ab5ef76bd6458b1519_1617477081.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4564,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 24627,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "2413ec7ddffdbda6fbc7af17.webp.asset.json",
+      "seconds": 1.34,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_916b30964d88805cd5cc6a6242de3b21_1647620979.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5062,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 30837,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "cf7e1905f8034bd7d908f15d.webp.asset.json",
+      "seconds": 1.41,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_ae4a4116182af2365ce6aaba32d1faf3_1763585994.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5912,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 33284,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "cb3c95f90cbd8df50081f376.webp.asset.json",
+      "seconds": 1.36,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_fd42284f6ba5b307c36c7223feb7495a_1550361947.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5842,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35047,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "c44036065df1aa2025ef7f98.webp.asset.json",
+      "seconds": 1.42,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_fd42284f6ba5b307c36c7223feb7495a_1554506948.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4794,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 30131,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "0e89ae86f714584edfd70d88.webp.asset.json",
+      "seconds": 1.32,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_fd42284f6ba5b307c36c7223feb7495a_1560614978.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7354,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 38466,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "c021dfc6458ecafdb210ee40.webp.asset.json",
+      "seconds": 1.41,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_fd42284f6ba5b307c36c7223feb7495a_1562702303.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4698,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 28712,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "6efe2521ca9e149097f35add.webp.asset.json",
+      "seconds": 1.4,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_fd42284f6ba5b307c36c7223feb7495a_1584044974.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7644,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 36888,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "097f87139061854d6c13d091.webp.asset.json",
+      "seconds": 1.4,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_fd42284f6ba5b307c36c7223feb7495a_1648233336.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6774,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 36214,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "a6adedd467744f28ee84313b.webp.asset.json",
+      "seconds": 1.35,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_fd42284f6ba5b307c36c7223feb7495a_1649079933.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6862,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 30657,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "fa127c504c6e1e8c558f9e4f.webp.asset.json",
+      "seconds": 1.36,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_fd42284f6ba5b307c36c7223feb7495a_1651684970.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4668,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 29160,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "50007720fde9736691fc275e.webp.asset.json",
+      "seconds": 1.39,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_fd42284f6ba5b307c36c7223feb7495a_1679950902.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4428,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 28549,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "0e9922577e9ba17e2395770a.webp.asset.json",
+      "seconds": 1.47,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/djerycomDOTcom_fd42284f6ba5b307c36c7223feb7495a_1704446002.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6370,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35686,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "06c12e5fa222c386ed96d670.webp.asset.json",
+      "seconds": 1.81,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/artists/thumbsX200px/erycom_57db208403cc1698677836b9d666e9c8_1463311700.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10294,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 47235,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "b7094a135209b8234843beb0.webp.asset.json",
+      "seconds": 1.38,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_049753b17a6a80ca6dad3a954edf51bf_1702670131_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9496,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 45878,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "82bb7ba8872a3404e464cc48.webp.asset.json",
+      "seconds": 1.58,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_087df640ee51c3f5d66f9774e7fa1491_1511669497_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10656,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 47219,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "19bd090674d62a6a3fba4b9d.webp.asset.json",
+      "seconds": 1.67,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_09fdf52a87df25d02fe4e6a6d14fa214_1579781648_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5446,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 32229,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "49eec661f54043adb74c8517.webp.asset.json",
+      "seconds": 1.86,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_0e6f1a8f9b9343b13e2e6cff3b8d410c_1554563479_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 12584,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 50547,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "623614f211ed72174ba9826a.webp.asset.json",
+      "seconds": 1.5,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_0f54c01d7b529faffc511f943d881e13_1576480718_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6648,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 37183,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "8ed359e00206e9915583e3ba.webp.asset.json",
+      "seconds": 1.56,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_10c094915c6cb2e80823fe4100894a87_1579730251_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7178,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 36645,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "4869470586c7ef2ef4efe054.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_122dd86c06cac467c175ae7591d5e363_1648235591_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7290,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 37465,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "14e1cef476e200dba0fa7487.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_13b7cc4f1ea846322e0c5b6571e527d3_1628345577_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8152,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 42558,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "db7c81afe1093e2da4b66cd9.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_15306536619e72968f55a3309de2f474_1544045493_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5616,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 34071,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "4f75541658f472aa1efe9b2e.webp.asset.json",
+      "seconds": 1.5,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_15f1f96437626f8bde8a5d60bbe8f09a_1628346338_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9442,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 43576,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "5c7fc71e82166ef1c53e6f97.webp.asset.json",
+      "seconds": 1.62,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_17a214ee215197aea4b3956fbd32a3d1_1741449745_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7844,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 40248,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "2cedeb180892081a06b8cbe9.webp.asset.json",
+      "seconds": 1.5,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_184a25e04743f224b361634108474989_1512232488_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 11454,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 49943,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "2b813e86b1265a5526ef66c6.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_1abe9cc020aa68f4721f32bb011d16dc_1580327821_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7822,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 41983,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "f0c9cbf7bd28360fac0c95bf.webp.asset.json",
+      "seconds": 1.7,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_1f7e472c96c705013349016c0eb77222_1519586992_cover.png"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4810,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 28126,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "ab71de8e481e800bcf7b034d.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_2b3c91e3295ebe43dce2a98473b455ac_1580257016_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7170,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 34544,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "9f983f2878347520308f0e42.webp.asset.json",
+      "seconds": 1.68,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_2b6c50425b2a16fd38e091ebb4429ac3_1741466894_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7012,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35937,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "87e44646e0b520b5cf8fdfe4.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_2bbb2bd1ffcc1c10e7f293ca98942526_1580327813_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4752,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 28948,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "c0077acaca913b86215b1aae.webp.asset.json",
+      "seconds": 1.38,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_2e7e5b7cb36fcc58c140169b78f013f0_1623605121_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6240,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 33649,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "7f931f14e8fbf247ebbf58e9.webp.asset.json",
+      "seconds": 1.34,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_3233f01c3d3833068d3c43e7a4b2312f_1647621646_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4418,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 26094,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "740f7e02dd27c4e5b01849cc.webp.asset.json",
+      "seconds": 1.37,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_32809434b9c34c71d72a5735d5b62ae0_1618828383_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8158,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 39959,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "8aa9a7a1b763b588859f58c6.webp.asset.json",
+      "seconds": 1.59,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_32811a4d2c7d50c9d130c48f23aeddb1_1580257118_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5764,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 31778,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "cbbb8e6dec52080104bd8b10.webp.asset.json",
+      "seconds": 1.66,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_32c4efd579aa444db51ac2797cc2098d_1648235683_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7372,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 36928,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "5663cc953e90fff2612f467b.webp.asset.json",
+      "seconds": 1.35,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_39a195f28bcba51f18223de162cea786_1765644596_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9412,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 41535,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "a1fd7a19df66e316a6170323.webp.asset.json",
+      "seconds": 1.35,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_39b90f42b9d02d2a54d52eda06d6c8c3_1639766067_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8448,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 43696,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "60a0a5c209a141006bcf045a.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_3d03e20f3fc87b90493bee3a428fccf7_1628344621_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 11358,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 46464,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "6025af6531350aa7bf04b11b.webp.asset.json",
+      "seconds": 1.33,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_3dc0e5e7f6fee289c390a2e06fdd2ffa_1647621697_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7596,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 40701,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "0a4992a9265b3b6d5bbcc510.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_42db1b5a1a65a9028591ffa29f1e578e_1519587419_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 12736,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 52653,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "8d4bdefef72534296abf5b32.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_447e8ab296ae3af1b79e03972e9b8739_1576103306_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9856,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 46024,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "27a097bcce3bba213b9535be.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_44ea0ac77a934c059fbb818ad1aecdf2_1596825934_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6940,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 37061,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "bfbcb0ffe1f2331e5a8e8a0c.webp.asset.json",
+      "seconds": 1.6,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_472d6120ad1d92ed7e37a659fba45dfa_1628344993_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6804,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35943,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "b93cb2899e99cc045fadcc70.webp.asset.json",
+      "seconds": 2.1,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_4834f6a741e921e170b13c21b8b4efff_1554508224_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4810,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 28126,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "3fbbe848ca69347b9698bafc.webp.asset.json",
+      "seconds": 1.4,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_4a113cc65183008b6450bcc440210de4_1580257140_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6342,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35877,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "6d325934a721ad3653d5a553.webp.asset.json",
+      "seconds": 1.62,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_4a414ba2c8d832653eeebe119160a82d_1585408428_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8918,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 41963,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "d583ef5b8e16ae39c30541a8.webp.asset.json",
+      "seconds": 1.42,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_4b252ad4ecf958e7816e00cb7864b4d5_1544044865_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3932,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 21713,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "2957eec82c1b63332bede63f.webp.asset.json",
+      "seconds": 1.56,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_4d6a052f38ee1ceb4ddee84f9a5be051_1580257048_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7830,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 39701,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "4e85b845e8b89554c23bb5e7.webp.asset.json",
+      "seconds": 1.55,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_530789b5633f161c87b75cb903c47180_1544044175_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7668,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 33821,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "bdf29f4d5cad449fbe2de6be.webp.asset.json",
+      "seconds": 1.59,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_55a9b444284d546e029455e148189da3_1579956539_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 12864,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 51305,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "b7ea03455d1ebccb33377a1f.webp.asset.json",
+      "seconds": 1.36,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_592fa522a391bbf23740c01b6f60b380_1647621604_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7286,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 37778,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "d23be72be68f63cb5cf62bee.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_5a4e6ddec39129ebc0ff5af4ce0895ce_1511671047_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6396,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35993,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "957ef83a3583a5236625d9f2.webp.asset.json",
+      "seconds": 1.55,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_5a6f949363e322b5cd71621a987f4da7_1593095290_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10650,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 49406,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "ef2ad82eec11b58386c81399.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_5b6fb23ffb681be2bc4940f3161b289e_1648235654_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6396,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35993,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "9c6cbe66df03ab2cd6c91454.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_5c7949ef99c5f8e2105a1447af623097_1593095242_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4252,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 27930,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "4ec509d588136b97d9be0cfc.webp.asset.json",
+      "seconds": 1.56,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_5d6bf97d4b96a9bc0eb821dc6f1ffcb7_1592747018_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8846,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 44899,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "d9999c07952a1888afc1b43f.webp.asset.json",
+      "seconds": 1.62,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_62a3672896c9f375076898931450ee26_1576480566_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6370,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 35464,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "db80f38c2086e9e1833055f4.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_6817cdbbabe4ad72ff469555bbd2791d_1649158083_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10416,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 46301,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "32073684dc4eba1f5e7eb724.webp.asset.json",
+      "seconds": 2.19,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_69354dcbd4ab6459160ccb7d3d12a421_1680830632_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5004,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 29859,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "69681adcc6f926c7f979aef9.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_6d43d68cdc9c74845218d3215a583ecd_1623605163_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5370,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 32943,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "e524dd378d7fdfd94876fb7d.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_6e6af542e4a784c295ca4347534577ef_1593877122_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5982,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 33761,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "aa59cdfdef5cb7912cf332f7.webp.asset.json",
+      "seconds": 1.6,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_6fd58c60044b4b213933fd769ec5ca7d_1668090345_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6896,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 38149,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "e25686c667e6d9e7cf703d45.webp.asset.json",
+      "seconds": 1.68,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_70daaee66e7764f91ebfc748a604aeef_1628346267_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4752,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 28948,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "1562c9b62b817af12b1a8d3c.webp.asset.json",
+      "seconds": 1.39,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_71fd8e6b1b2d99683afd133b2a76338c_1623605105_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10014,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 45251,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "b918619a7d732f2c540f47a0.webp.asset.json",
+      "seconds": 1.7,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_72ac646e72226123f1811bbc55c6d433_1647009903_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9520,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 43650,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "03311bf2b8e6d1a864a14e69.webp.asset.json",
+      "seconds": 1.64,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_7826f54e408d56046ca9057c1c66450e_1676361147_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6396,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35993,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "ba6b2bcc3a7dce6c351cc1b9.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_7a94fafcacfef94018e438e89ff8585b_1593095193_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6396,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35993,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "aff208936413be1189129a8f.webp.asset.json",
+      "seconds": 1.49,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_7d56c7bf55a7abc46161fea2cf518462_1593095283_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5566,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 29014,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "37f60f7f4d2303564e633c29.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_862e0b391231f374e1b48b50ad987a7c_1648235676_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 12262,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 50007,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "61e3fcea4fd16bdc42f3bd2a.webp.asset.json",
+      "seconds": 1.42,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_909fe61a25008b309aa263c95fb0ffb0_1580132021_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 14146,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 58245,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "e807841a508113101d34d963.webp.asset.json",
+      "seconds": 1.37,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_95a3d843c8f4ea1e824dfabe4345ae19_1576480482_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7094,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35368,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "cb2360e6022ddae5ebe3101a.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_98e611f5fd77a26d6e2d802d3d1b018b_1628344852_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8662,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 41257,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "abc2b27386e497745b3fe15c.webp.asset.json",
+      "seconds": 1.37,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_9c6ecf6a6d73d69939088f2ed89466f7_1532206263_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6396,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35993,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "06f8a13ea1bec30d4f96d2e5.webp.asset.json",
+      "seconds": 1.49,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_9f2b6f2a74b27697552f260f66da3f75_1593095260_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5186,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 30013,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "194dbd64d536e5588378cc5a.webp.asset.json",
+      "seconds": 1.36,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_a0cb7c74808e74e58eefc08d5b6bdb75_1579716562_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4978,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 29614,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "5f30429229af2ac019ce858e.webp.asset.json",
+      "seconds": 1.35,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_a1326d820665aae5dcab8930a7836119_1763586253_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6690,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 37014,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "d77faa331bc7625f4965a402.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_a1c779c7fa35bfdb65779e7ab9823343_1607540799_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8184,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 40014,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "1c803c54212d50d98d6727b5.webp.asset.json",
+      "seconds": 1.58,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_a34880c22b9d6309662206312b5eaf55_1587734634_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4874,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 29083,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "176e116e0a902f4e81e11232.webp.asset.json",
+      "seconds": 1.59,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_a3b856677fab1ad0071732d9989e44a6_1585408541_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7616,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 38473,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "02b237db514bdfd85a74a731.webp.asset.json",
+      "seconds": 1.43,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_a9d295b33ab87720e2935eac28a09b18_1629318024_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7648,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 38068,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "ae3d5f5adbe0f0879dc917ec.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_adb1316ca4893e2c6564e2955766c4b7_1628345542_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6446,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 33346,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "207a9de55c6530b1d0a897d2.webp.asset.json",
+      "seconds": 1.65,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_b0e7a8da19884142e7456ea8bb58e35b_1562704832_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9822,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 44540,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "04908b3c86fea9a4d7fda012.webp.asset.json",
+      "seconds": 1.4,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_b66a03d89d7d9dbe7fa4ca06adf8ad0b_1580327832_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7864,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 40923,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "f3bc1b6430de9850bfa32c26.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_b791d5f0003435fb6ddbe3ef0baad179_1585408499_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6982,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 32721,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "2e1521d98a3c46cf49b5b842.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_bebd7fde208a2cc2dbf0508dc16395de_1648235598_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5692,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 31201,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "64591721def4a207e300219a.webp.asset.json",
+      "seconds": 2.09,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_c312ccc7a843cbd90668ceaa7fe3a61c_1619825436_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8580,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 41187,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "39baebdad8b1ec3f5397819e.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_c342c3e92c7a61b570889c846bed162e_1580327826_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5348,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 32696,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "d3ab08a665c5dff916baf40e.webp.asset.json",
+      "seconds": 1.39,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_c4356a07341341797428f24c8e4697a8_1766920252_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 13758,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 55220,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "437181e8b0e2014a97fabd67.webp.asset.json",
+      "seconds": 1.36,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_c64057cc71e2cc72743d34d44d306fef_1700587560_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7072,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 37109,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "ac4a5ca5d79ede9334070f53.webp.asset.json",
+      "seconds": 1.71,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_d480aa1d7a4d314820c1aae79640609c_1628345034_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8144,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 41526,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "67f69399b80e3dfef1e0ab9b.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_d557d3f98c97ae736204ed0d3e34812c_1648235556_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6520,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 35118,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "3e203b489d8c2c2d6e3ab515.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_d6260576d58e511ba3ff41479bf31e2e_1648235692_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8918,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 41051,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "56eebadffb1f6432cf69547f.webp.asset.json",
+      "seconds": 1.39,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_d86d4bc49264837e36488afa89f2c9c2_1647621564_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5590,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 32020,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "4c941068535aa10ef120136a.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_dba47f65e77907a108350ab382d9d4a6_1648235632_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6398,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 36228,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "3d0cfa93dca19bb5d3b72e52.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_dc8a2267d35e93a289b3aad2ed25fed5_1648235575_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10946,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 49173,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "c80d75dd201585a8101d53b9.webp.asset.json",
+      "seconds": 1.59,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_dcb6bff27e334e3a5c8574387c13d44c_1607539403_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7864,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 39084,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "768292a2f914e86fdee21298.webp.asset.json",
+      "seconds": 1.55,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_e293ae3ee6e71298fb290620bb7cdd3c_1648556041_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9366,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 46609,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "0894121156ca45d65487857b.webp.asset.json",
+      "seconds": 1.57,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_e3a1b8ad61eaeb16a1188c3586ff82c0_1574290858_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9004,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 39542,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "4ffb19d66009beee4e6e7dce.webp.asset.json",
+      "seconds": 1.56,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_e573d2baa2959e4abac293fffb4010d9_1649080889_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5450,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 34160,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "971b91a96921aa98da387a89.webp.asset.json",
+      "seconds": 1.43,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_e8dc7544726706f1ffa3de99d07cf515_1547412018_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5040,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 29527,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "d3604f038f42d68ca06f4ef9.webp.asset.json",
+      "seconds": 1.87,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_f02674db1f5ddf1fb0a41d13c378516d_1623605154_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5990,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 34477,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "fe194618531fdc787308cad1.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_f07185f9f785815d7669972c2b987d33_1596825885_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 9964,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 46199,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "efa17f870fa07f5f993378f5.webp.asset.json",
+      "seconds": 1.35,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_f3b019d454f5762180be99db554f2a49_1647621498_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4958,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 25903,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "dd3c9538f74632d372fac917.webp.asset.json",
+      "seconds": 1.59,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_f4f8c9a4c505af41d59eae279b0d11d3_1596827301_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7346,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 38731,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "7601e366480d8f58855aa432.webp.asset.json",
+      "seconds": 1.54,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_f9deb852b7219bda5cb38e662cc09608_1580257022_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6538,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35762,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "97edeb358cd6d243d11d8e6a.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_fc04fedea57fb32896419d9bea45595d_1625322216_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7086,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 36864,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "4f624508e68b56e1b686e99e.webp.asset.json",
+      "seconds": 1.36,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_fc936dd34da218eabd88860d20bb59d5_1576008869_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7784,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 41307,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "bdbcb4ac32228ee7305e963c.webp.asset.json",
+      "seconds": 1.67,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_fd39a27d936c1ca915d6932bd859c890_1519587621_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5630,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 29353,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "1c257ad93bd64a9e0cff2f99.webp.asset.json",
+      "seconds": 1.34,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_fdcd51fe40a3548896f5f89b17abca76_1683808557_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10350,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 45949,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "db624c617940e2133615abd9.webp.asset.json",
+      "seconds": 1.63,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_feed1505a5807d925d1bc043529f6edf_1580256975_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7780,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 41363,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "c62c80124a9f60c5dc8fb19c.webp.asset.json",
+      "seconds": 1.41,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/djerycomDOTcom_fefee15834db4d7b1d672540b0e16db9_1519587280_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8052,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 38728,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "6c8f8d3e8d0a583245cb4a48.webp.asset.json",
+      "seconds": 1.46,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_1d1cfa378315377477efd82e6b7b1f8b_1463312478_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8648,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 40857,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "c33a99eed62e8baa7a450613.webp.asset.json",
+      "seconds": 1.36,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_37d46b86c1850cfcf6dc5904c1a054dd_1463312712_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 3880,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 28201,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "fc74e4b74225c24165d34c4c.webp.asset.json",
+      "seconds": 1.97,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_416dd66d558ef52f1de8590df26d03bd_1463313699_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7490,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 39424,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "a575fbc3c4c565ef01f7cba8.webp.asset.json",
+      "seconds": 2.4,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_4b91e554b1b39101f00d491cb2dec28f_1463312308_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5068,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 30903,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "cdd7f118bea4005fd689ed5b.webp.asset.json",
+      "seconds": 1.4,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_6975aae38ad8ebb4980e9fc315c4359f_1463314030_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 10522,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 46189,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "d7d9177f99419e198bc614bd.webp.asset.json",
+      "seconds": 1.92,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_7803b2040273bd2ae8a3af7653ef7da1_1463313313_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5098,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 30612,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "cf4edaf2e66ba780c46811e7.webp.asset.json",
+      "seconds": 1.41,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_8e5aad91308088501a37ab22fd7b9b4b_1463313201_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7104,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 38813,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "7df74fd1b53cc9e14c99c38b.webp.asset.json",
+      "seconds": 1.78,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_d434be054176f8970f7bc88f0a3b1d8f_1463313766_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6432,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 35838,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "61691c3c48d35a56b631cedf.webp.asset.json",
+      "seconds": 2.5,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_d5a9fe219685b9634f766cbff0b5f562_1463312391_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5146,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 30267,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "ecab7931b4e3724849c1ea99.webp.asset.json",
+      "seconds": 1.58,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_d930c99fc3f8b394ffea374aaeef5093_1463869346_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 8532,
+      "bakedDimensions": [
+        200,
+        199
+      ],
+      "originalBytes": 40449,
+      "originalDimensions": [
+        200,
+        199
+      ],
+      "pointer": "92c72208a7c2d5cffcd4f607.webp.asset.json",
+      "seconds": 1.53,
+      "status": "baked",
+      "url": "https://www.djerycom.ug/uploads/songcover/thumb200/howwebiz_e83f83c8358f6d99458fe08678e8ecd2_1463314653_cover.jpg"
+    }
+  ],
+  "scope": "mixed",
+  "seconds": 99.0,
+  "selected": 250,
+  "sourceHosts": {
+    "cdn.howwe.ug": 125,
+    "www.djerycom.ug": 125
+  },
+  "statuses": {
+    "baked": 250
+  },
+  "workers": 4
+}

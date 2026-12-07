@@ -1,0 +1,566 @@
+{
+  "bakedBytes": 776778,
+  "eligibleUniqueUrls": 32,
+  "limit": 100,
+  "maxDimension": 512,
+  "offset": 0,
+  "originalBytes": 3666332,
+  "quality": 80,
+  "results": [
+    {
+      "attempts": 1,
+      "bakedBytes": 4078,
+      "bakedDimensions": [
+        180,
+        224
+      ],
+      "originalBytes": 4226,
+      "originalDimensions": [
+        180,
+        224
+      ],
+      "pointer": "059256a870925acb34e5bade.webp.asset.json",
+      "seconds": 1.3,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/beenie-gunter_1712655362.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5466,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 8338,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "391e382ee79de680b17b3bcb.webp.asset.json",
+      "seconds": 1.3,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/feffe-bussi_1782200733.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 5838,
+      "bakedDimensions": [
+        200,
+        156
+      ],
+      "originalBytes": 8390,
+      "originalDimensions": [
+        200,
+        156
+      ],
+      "pointer": "a282b65d75a32ae40634e283.webp.asset.json",
+      "seconds": 1.43,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_7be18caba49e8a12ea0991c10173ef57_1382859718.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6816,
+      "bakedDimensions": [
+        200,
+        198
+      ],
+      "originalBytes": 19258,
+      "originalDimensions": [
+        200,
+        198
+      ],
+      "pointer": "f4a3420688c4c0c140480279.webp.asset.json",
+      "seconds": 1.3,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_e92964894539a37a6548973038320007_1398442540.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6474,
+      "bakedDimensions": [
+        200,
+        211
+      ],
+      "originalBytes": 6109,
+      "originalDimensions": [
+        200,
+        211
+      ],
+      "pointer": "2f8669f70233cf8386e003d7.webp.asset.json",
+      "seconds": 2.8,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwe_fik-fameica_1575361981.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6640,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 37842,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "777127ea0c86abfc7ad24e2d.webp.asset.json",
+      "seconds": 1.3,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwebiz_0494146589662deca50d2bbe063a0f71_1477462268_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 4538,
+      "bakedDimensions": [
+        200,
+        200
+      ],
+      "originalBytes": 23262,
+      "originalDimensions": [
+        200,
+        200
+      ],
+      "pointer": "b686170f24858d86538becde.webp.asset.json",
+      "seconds": 1.51,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/howwebiz_a3389a8c1826c0155a78fc5e6933c2d6_1464625812_cover.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 7132,
+      "bakedDimensions": [
+        180,
+        180
+      ],
+      "originalBytes": 11098,
+      "originalDimensions": [
+        180,
+        180
+      ],
+      "pointer": "9f7b167d873b40b9897f9109.webp.asset.json",
+      "seconds": 1.41,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_arts_/_180_/ziza-bafana_1762432479.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 46464,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 118944,
+      "originalDimensions": [
+        900,
+        900
+      ],
+      "pointer": "81e85e3e8de217454a6ecb91.webp.asset.json",
+      "seconds": 1.39,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/akwwwo_1711655447.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 18572,
+      "bakedDimensions": [
+        480,
+        360
+      ],
+      "originalBytes": 14857,
+      "originalDimensions": [
+        480,
+        360
+      ],
+      "pointer": "e5af27ea940ce65aedf3a7a4.webp.asset.json",
+      "seconds": 1.31,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/chakala_1709907255.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 39656,
+      "bakedDimensions": [
+        512,
+        502
+      ],
+      "originalBytes": 59304,
+      "originalDimensions": [
+        720,
+        706
+      ],
+      "pointer": "42a1f952a4ff0c76e2254a82.webp.asset.json",
+      "seconds": 1.68,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/dewfw_1734491382.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 31770,
+      "bakedDimensions": [
+        410,
+        512
+      ],
+      "originalBytes": 176638,
+      "originalDimensions": [
+        1440,
+        1800
+      ],
+      "pointer": "1b2c4e3e15021d85addfc5b5.webp.asset.json",
+      "seconds": 1.44,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/dune_1749886387.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 20134,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 65484,
+      "originalDimensions": [
+        680,
+        680
+      ],
+      "pointer": "b6acdfee3dd0c98e56a01a6b.webp.asset.json",
+      "seconds": 1.63,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1772198681.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 26960,
+      "bakedDimensions": [
+        512,
+        510
+      ],
+      "originalBytes": 101110,
+      "originalDimensions": [
+        682,
+        680
+      ],
+      "pointer": "2ac2f3e94e7c993b23fecef6.webp.asset.json",
+      "seconds": 1.47,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1773976847.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 52848,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 341458,
+      "originalDimensions": [
+        800,
+        800
+      ],
+      "pointer": "5923c18349aed8dc076acf74.webp.asset.json",
+      "seconds": 1.52,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1776255751.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 25018,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 67649,
+      "originalDimensions": [
+        680,
+        680
+      ],
+      "pointer": "9bea9f7d1ae29de5fcac31c5.webp.asset.json",
+      "seconds": 1.55,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1782200308.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 23662,
+      "bakedDimensions": [
+        300,
+        300
+      ],
+      "originalBytes": 37778,
+      "originalDimensions": [
+        300,
+        300
+      ],
+      "pointer": "cf3aa316f3ff776be3a0dc24.webp.asset.json",
+      "seconds": 1.58,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1785473930.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 24436,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 165245,
+      "originalDimensions": [
+        1170,
+        1170
+      ],
+      "pointer": "c00d7e8fcb584b543d261f55.webp.asset.json",
+      "seconds": 2.69,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1785616685.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 41902,
+      "bakedDimensions": [
+        510,
+        512
+      ],
+      "originalBytes": 149370,
+      "originalDimensions": [
+        817,
+        821
+      ],
+      "pointer": "842f131f6fb2df9f273c18b7.webp.asset.json",
+      "seconds": 1.4,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1787179275.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 17804,
+      "bakedDimensions": [
+        508,
+        512
+      ],
+      "originalBytes": 71776,
+      "originalDimensions": [
+        1040,
+        1049
+      ],
+      "pointer": "29d5e52d42ab1c7de879c062.webp.asset.json",
+      "seconds": 1.66,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1791976777.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 23904,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 45538,
+      "originalDimensions": [
+        578,
+        578
+      ],
+      "pointer": "f96b6c2b790c3a274297ca88.webp.asset.json",
+      "seconds": 1.68,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1792166571.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 34768,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 178490,
+      "originalDimensions": [
+        1080,
+        1080
+      ],
+      "pointer": "1730ad19496a22c1eb4c99c6.webp.asset.json",
+      "seconds": 1.69,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1793904455.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 33652,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 190124,
+      "originalDimensions": [
+        1125,
+        1125
+      ],
+      "pointer": "b54b8477ab43d0db3bcb43cc.webp.asset.json",
+      "seconds": 1.64,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1794241117.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 29686,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 116283,
+      "originalDimensions": [
+        800,
+        800
+      ],
+      "pointer": "9a77ed395267517ea92fab79.webp.asset.json",
+      "seconds": 2.73,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1794603822.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 49704,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 275826,
+      "originalDimensions": [
+        1200,
+        1200
+      ],
+      "pointer": "abbfafee6e7309fd8759ba4c.webp.asset.json",
+      "seconds": 1.55,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1794604109.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 43116,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 349874,
+      "originalDimensions": [
+        1200,
+        1200
+      ],
+      "pointer": "4ac9bb210ddccf0c7d313449.webp.asset.json",
+      "seconds": 1.69,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1794917837.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 26162,
+      "bakedDimensions": [
+        505,
+        512
+      ],
+      "originalBytes": 145664,
+      "originalDimensions": [
+        973,
+        987
+      ],
+      "pointer": "197cdaa1b81042cc24c02df1.webp.asset.json",
+      "seconds": 1.93,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1794992793.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 27040,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 449350,
+      "originalDimensions": [
+        2048,
+        2048
+      ],
+      "pointer": "1b61400a3808b7963ad6dfb5.webp.asset.json",
+      "seconds": 2.2,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1795775312.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 20348,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 173912,
+      "originalDimensions": [
+        1600,
+        1600
+      ],
+      "pointer": "05406bedbc7123ede670e002.webp.asset.json",
+      "seconds": 1.99,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/howwe_cover_1796222346.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 39442,
+      "bakedDimensions": [
+        512,
+        493
+      ],
+      "originalBytes": 148437,
+      "originalDimensions": [
+        748,
+        720
+      ],
+      "pointer": "26c232d7363a5c13044b03fa.webp.asset.json",
+      "seconds": 1.4,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/more_time_1686855561.jpg"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 26678,
+      "bakedDimensions": [
+        512,
+        512
+      ],
+      "originalBytes": 79628,
+      "originalDimensions": [
+        1024,
+        1024
+      ],
+      "pointer": "459e1b925673e9b824b5a0eb.webp.asset.json",
+      "seconds": 1.39,
+      "status": "baked",
+      "url": "https://cdn.howwe.ug/_sng_cvrs_/wedqe_1745442676.webp"
+    },
+    {
+      "attempts": 1,
+      "bakedBytes": 6070,
+      "bakedDimensions": [
+        300,
+        300
+      ],
+      "originalBytes": 25070,
+      "originalDimensions": [
+        300,
+        300
+      ],
+      "pointer": "0f94babbee1694c1b8268192.webp.asset.json",
+      "seconds": 2.74,
+      "status": "baked",
+      "url": "https://raw.githubusercontent.com/Fresh-Teacher/Fresh-Teacher-s-Radio/main/logo.png"
+    }
+  ],
+  "scope": "pilot",
+  "seconds": 14.09,
+  "selected": 32,
+  "sourceHosts": {
+    "cdn.howwe.ug": 31,
+    "raw.githubusercontent.com": 1
+  },
+  "statuses": {
+    "baked": 32
+  },
+  "workers": 4
+}
